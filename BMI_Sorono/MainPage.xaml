@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BMI_Sorono.MainPage"
+             BackgroundColor="#0F172A">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="25">
+
+            <Label Text="BMI Calculator"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="White"/>
+
+            <Border StrokeThickness="0"
+                    BackgroundColor="#1E293B"
+                    StrokeShape="RoundRectangle 20"
+                    Padding="20">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Height (inches)"
+                           TextColor="White"
+                           FontSize="16"/>
+
+                    <Entry x:Name="HeightEntry"
+                           Keyboard="Numeric"
+                           BackgroundColor="Transparent"
+                           TextColor="White"
+                           Placeholder="Enter height"/>
+
+                    <Label Text="Weight (kg)"
+                           TextColor="White"
+                           FontSize="16"/>
+
+                    <Entry x:Name="WeightEntry"
+                           Keyboard="Numeric"
+                           BackgroundColor="Transparent"
+                           TextColor="White"
+                           Placeholder="Enter weight"/>
+
+                    <Button Text="Calculate BMI"
+                            BackgroundColor="#6366F1"
+                            TextColor="White"
+                            CornerRadius="25"
+                            HeightRequest="50"
+                            Clicked="OnCalculateClicked"/>
+
+                </VerticalStackLayout>
+            </Border>
+
+            <Border StrokeThickness="0"
+                    BackgroundColor="#1E293B"
+                    StrokeShape="RoundRectangle 20"
+                    Padding="20">
+
+                <VerticalStackLayout Spacing="10">
+
+                    <Label Text="Result"
+                           FontSize="20"
+                           TextColor="White"
+                           HorizontalOptions="Center"/>
+
+                    <Label x:Name="BmiResultLabel"
+                           FontSize="40"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"
+                           TextColor="White"/>
+
+                    <Label x:Name="CategoryLabel"
+                           FontSize="18"
+                           HorizontalOptions="Center"
+                           TextColor="White"/>
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
